@@ -11,7 +11,7 @@ export const Loader = ({ onComplete }) => {
     { text: "LOADING ASSETS & STARFIELD MATRIX...", icon: "assets" },
     { text: "LOADING ENGINEERING STACK (REACT, NODE, FASTAPI)...", icon: "stack" },
     { text: "MOUNTING DISTRIBUTED API SYSTEMS & DATABASES...", icon: "db" },
-    { text: "SYSTEM VERIFIED — LAUNCHING PORTFOLIO...", icon: "ready" }
+    { text: "SYSTEM VERIFIED - LAUNCHING PORTFOLIO...", icon: "ready" }
   ];
 
   useEffect(() => {

@@ -189,7 +189,9 @@ export const Contact = () => {
                   className="group flex items-start space-x-3.5 p-3 rounded-lg bg-slate-900/40 hover:bg-slate-900 border border-slate-800/90 hover:border-slate-700 transition-colors"
                 >
                   <div className="w-9 h-9 rounded-md bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 shrink-0">
-                    <span className="font-bold text-xs">𝕏</span>
+                    <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs font-mono-code text-slate-400 font-medium uppercase">X (Twitter)</div>

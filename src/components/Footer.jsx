@@ -82,7 +82,7 @@ export const Footer = () => {
         {/* Bottom Attribution */}
         <div className="mt-8 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 font-mono-code gap-2">
           <div>
-            Built with React ⚛️, Tailwind CSS 🎨 & curiosity.
+            Built with React, Tailwind CSS & curiosity.
           </div>
           <div className="text-slate-400">
             © {new Date().getFullYear()} Debanjan Chakraborty. All rights reserved.

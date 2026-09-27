@@ -1,10 +1,10 @@
-# Debanjan Chakraborty — Full-Stack Engineer Portfolio
+# Debanjan Chakraborty - Full-Stack Engineer Portfolio
 
 A production-ready, highly responsive personal portfolio website for **Debanjan Chakraborty**, 4th-year B.Tech Electronics & Communication Engineering student at Coochbehar Government Engineering College, positioning his primary professional identity as a **Full-Stack Engineer** with specialized interests in Computer Science, Backend Architecture, System Design, and AI/ML applications.
 
 ---
 
-## ⚡ Key Highlights & Visual System
+## Key Highlights & Visual System
 
 - **Cosmic Starfield Visual Language**: Styled directly around `Picture 1` (deep space obsidian black, diamond starlight white, and electric starlight cyan/blue accents).
 - **Profile Image Integration**: Seamless professional integration of `Picture 2` with starlight glowing frame, status badge (`● Available for opportunities`), and responsive layout.
@@ -17,7 +17,7 @@ A production-ready, highly responsive personal portfolio website for **Debanjan 
 
 ---
 
-## 📁 Project Architecture
+## Project Architecture
 
 ```
 debanjan-portfolio/
@@ -60,7 +60,7 @@ debanjan-portfolio/
 
 ---
 
-## 🚀 Getting Started & Deployment Guide
+## Getting Started & Deployment Guide
 
 Follow these steps to run the portfolio locally and deploy to production on Vercel:
 
@@ -130,7 +130,7 @@ Click **Deploy**. Vercel will build the frontend assets using Vite and automatic
 
 ---
 
-## 🔒 Security & Performance Considerations
+## Security & Performance Considerations
 
 - **No Hardcoded Secrets**: All SMTP credentials and endpoints use environment variables.
 - **Reply-To Headers**: Form inquiries automatically set the sender's email as `Reply-To`, allowing one-click responses directly from your email client.

@@ -144,7 +144,9 @@ export const Experience = () => {
                   >
                     <div>
                       <div className="flex items-center justify-between mb-2.5">
-                        <span className="text-lg">{step.emoji}</span>
+                        <span className="text-[10px] font-mono-code text-slate-400 font-semibold tracking-wider">
+                          PHASE
+                        </span>
                         <span
                           className={`text-[10px] font-mono-code px-1.5 py-0.5 rounded ${
                             isSelected
@@ -180,7 +182,7 @@ export const Experience = () => {
 
             <div className="mt-6 text-center">
               <span className="text-xs font-mono-code text-slate-500">
-                ☕ Java → 🧩 Data Structures & Algorithms → ⚙️ Backend Engineering → 🏗️ System Design → ☁️ Cloud & DevOps → 🤖 AI Application Engineering
+                Java → Data Structures & Algorithms → Backend Engineering → System Design → Cloud & DevOps → AI Application Engineering
               </span>
             </div>
           </div>

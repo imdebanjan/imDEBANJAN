@@ -3,7 +3,6 @@ export const skillCategories = [
     id: "programming",
     title: "Programming",
     icon: "Code",
-    emoji: "💻",
     description: "Core languages for systems, algorithms, and applications",
     skills: [
       { name: "Java", iconKey: "java", level: "Advanced", desc: "Object-oriented systems & DSA" },
@@ -19,7 +18,6 @@ export const skillCategories = [
     id: "frontend",
     title: "Frontend",
     icon: "Layers",
-    emoji: "⚛️",
     description: "Responsive, accessible, and high-performance user interfaces",
     skills: [
       { name: "React.js", iconKey: "react", level: "Advanced", desc: "Component architecture & hooks" },
@@ -35,7 +33,6 @@ export const skillCategories = [
     id: "backend",
     title: "Backend",
     icon: "Server",
-    emoji: "⚙️",
     description: "Scalable server architectures, APIs, and microservices",
     skills: [
       { name: "Node.js", iconKey: "nodejs", level: "Advanced", desc: "Event-driven asynchronous backend services" },
@@ -53,7 +50,6 @@ export const skillCategories = [
     id: "databases",
     title: "Databases",
     icon: "Database",
-    emoji: "🗄️",
     description: "Structured and unstructured data storage, caching, and schemas",
     skills: [
       { name: "PostgreSQL", iconKey: "postgresql", level: "Proficient", desc: "ACID transactions & relational schemas" },
@@ -68,7 +64,6 @@ export const skillCategories = [
     id: "ai-ml",
     title: "AI / ML",
     icon: "Brain",
-    emoji: "🤖",
     description: "Practical intelligent features, LLM integration, and ML systems",
     skills: [
       { name: "Python", iconKey: "python", level: "Proficient", desc: "Data pipelines & AI integrations" },
@@ -84,7 +79,6 @@ export const skillCategories = [
     id: "devops",
     title: "DevOps / Infrastructure",
     icon: "Cloud",
-    emoji: "☁️",
     description: "Containerization, environment configuration, and cloud pipelines",
     skills: [
       { name: "Docker", iconKey: "docker", level: "Proficient", desc: "Containerized environments & multi-stage builds" },
@@ -101,7 +95,6 @@ export const skillCategories = [
     id: "computer-science",
     title: "Computer Science",
     icon: "Cpu",
-    emoji: "🏗️",
     description: "Foundational engineering theory, algorithms, and distributed concepts",
     skills: [
       { name: "Data Structures & Algorithms", iconKey: "algo", level: "Advanced", desc: "Trees, graphs, dynamic programming & complexity" },

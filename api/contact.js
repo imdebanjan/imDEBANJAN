@@ -66,12 +66,12 @@ export default async function handler(req, res) {
       from: `"${safeName} (via Portfolio)" <${smtpUser}>`,
       to: recipientEmail,
       replyTo: safeEmail,
-      subject: `Portfolio Contact — ${safeSubject}`,
+      subject: `Portfolio Contact - ${safeSubject}`,
       text: `New message from your portfolio.\n\nName: ${safeName}\nEmail: ${safeEmail}\nSubject: ${safeSubject}\nPrefers Email Response: ${preferEmail ? 'Yes' : 'No'}\n\nMessage:\n${safeMessage}`,
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #030712; color: #f1f5f9; border-radius: 12px; border: 1px solid #1e293b;">
           <h2 style="color: #38bdf8; margin-top: 0; font-size: 20px; border-bottom: 1px solid #1e293b; padding-bottom: 12px;">
-            ⚡ New Message from Debanjan's Portfolio
+            New Message from Debanjan's Portfolio
           </h2>
           <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
             <tr>

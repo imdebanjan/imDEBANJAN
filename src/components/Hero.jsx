@@ -83,7 +83,7 @@ export const Hero = () => {
 
             {/* Secondary Text */}
             <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
-              I enjoy working across the stack — from frontend interfaces and backend architecture to databases, deployment and AI integration.
+              I enjoy working across the stack - from frontend interfaces and backend architecture to databases, deployment and AI integration.
             </p>
 
             {/* Minimal Engineering CTA Buttons */}
@@ -134,7 +134,7 @@ export const Hero = () => {
                 <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-xl overflow-hidden bg-slate-900">
                   <img
                     src={picture2}
-                    alt="Debanjan Chakraborty — Full-Stack Engineer"
+                    alt="Debanjan Chakraborty - Full-Stack Engineer"
                     className="w-full h-full object-cover object-top filter brightness-95 contrast-100"
                     loading="eager"
                   />

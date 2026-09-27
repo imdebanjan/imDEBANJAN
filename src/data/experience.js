@@ -2,7 +2,7 @@ export const experiences = [
   {
     id: "degree",
     type: "education",
-    role: "B.Tech — Electronics & Communication Engineering",
+    role: "B.Tech - Electronics & Communication Engineering",
     organization: "Coochbehar Government Engineering College",
     period: "4th Year Student (Final Year)",
     badge: "Undergraduate",
@@ -34,10 +34,10 @@ export const experiences = [
 ];
 
 export const currentlyExploring = [
-  { step: 1, title: "Java", emoji: "☕", desc: "Enterprise architecture & OOP principles", focus: "Language Deep-Dive" },
-  { step: 2, title: "Data Structures & Algorithms", emoji: "🧩", desc: "Complex graph theory & optimal space-time trade-offs", focus: "Problem Solving" },
-  { step: 3, title: "Backend Engineering", emoji: "⚙️", desc: "Microservices, caching strategies & robust middleware", focus: "System Reliability" },
-  { step: 4, title: "System Design", emoji: "🏗️", desc: "High availability, load balancing & scalable storage", focus: "Scale & Architecture" },
-  { step: 5, title: "Cloud & DevOps", emoji: "☁️", desc: "Container orchestration, CI/CD pipelines & edge execution", focus: "Deployment & Infra" },
-  { step: 6, title: "AI Application Engineering", emoji: "🤖", desc: "RAG architectures, agentic pipelines & LLM tool calling", focus: "Applied Intelligence" }
+  { step: 1, title: "Java", desc: "Enterprise architecture & OOP principles", focus: "Language Deep-Dive" },
+  { step: 2, title: "Data Structures & Algorithms", desc: "Complex graph theory & optimal space-time trade-offs", focus: "Problem Solving" },
+  { step: 3, title: "Backend Engineering", desc: "Microservices, caching strategies & robust middleware", focus: "System Reliability" },
+  { step: 4, title: "System Design", desc: "High availability, load balancing & scalable storage", focus: "Scale & Architecture" },
+  { step: 5, title: "Cloud & DevOps", desc: "Container orchestration, CI/CD pipelines & edge execution", focus: "Deployment & Infra" },
+  { step: 6, title: "AI Application Engineering", desc: "RAG architectures, agentic pipelines & LLM tool calling", focus: "Applied Intelligence" }
 ];

@@ -65,7 +65,7 @@ export const About = () => {
                 My primary focus is <span className="text-slate-100 font-medium">Full-Stack Development</span>, where I work across frontend development, backend engineering, APIs, databases and deployment.
               </p>
               <p>
-                I'm particularly interested in understanding complete software systems — how data moves through APIs, business logic, databases and infrastructure.
+                I'm particularly interested in understanding complete software systems - how data moves through APIs, business logic, databases and infrastructure.
               </p>
               <p>
                 Alongside software engineering, I'm passionate about <span className="text-slate-100 font-medium">Artificial Intelligence and Machine Learning</span> and enjoy exploring how AI can be integrated into practical applications.
