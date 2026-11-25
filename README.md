@@ -1,139 +1,189 @@
-# Debanjan Chakraborty - Full-Stack Engineer Portfolio
+<div align="center">
 
-A production-ready, highly responsive personal portfolio website for **Debanjan Chakraborty**, 4th-year B.Tech Electronics & Communication Engineering student at Coochbehar Government Engineering College, positioning his primary professional identity as a **Full-Stack Engineer** with specialized interests in Computer Science, Backend Architecture, System Design, and AI/ML applications.
+# Hi there, I'm Debanjan Chakraborty 👋
 
----
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=500&height=50&lines=Full+Stack+Developer;Golang+%26+Spring+Boot+Dev;Problem+Solver;Open+Source+Enthusiast)](https://git.io/typing-svg)
 
-## Key Highlights & Visual System
+<p align="center">
+  <a href="https://x.com/debanjantwt">
+    <img src="https://img.shields.io/badge/X-@debanjantwt-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  </a>
+  <a href="https://www.linkedin.com/in/debanjan11">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/imdebanjan">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:debanjanchakraborty108@gmail.com">
+    <img src="https://img.shields.io/badge/Email-debanjanchakraborty108@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-- **Cosmic Starfield Visual Language**: Styled directly around `Picture 1` (deep space obsidian black, diamond starlight white, and electric starlight cyan/blue accents).
-- **Profile Image Integration**: Seamless professional integration of `Picture 2` with starlight glowing frame, status badge (`● Available for opportunities`), and responsive layout.
-- **Initial Boot Experience**: Interactive system boot loading sequence (`DEBANJAN.CORE`, progress bar, module diagnostics) with instant-skip functionality.
-- **Full-Stack Engineering Stack**: Authentic vector logos for all technologies (React.js, Next.js, Node.js, Express, FastAPI, Python, Java, C++, TypeScript, PostgreSQL, MongoDB, Docker, Linux, Git, etc.).
-- **Interactive Projects Showcase**: Detailed project cards with expandable system architecture drawers displaying end-to-end data flows and component boundaries.
-- **Academic & Engineering Experience**: Clean timeline highlighting B.Tech in ECE and Web Development Internship at Prodigy InfoTech.
-- **Currently Exploring**: Interactive 6-step roadmap detailing active deep-dives (Java, DSA, Backend, System Design, DevOps, AI Applications).
-- **Production Contact Form**: Full-stack contact system with client-side validation, anti-spam honeypot, and `POST /api/contact` powered by Nodemailer (with `replyTo` header pointing to the visitor's email address).
-
----
-
-## Project Architecture
-
-```
-debanjan-portfolio/
-├── api/
-│   └── contact.js          # Vercel Serverless Function for Nodemailer contact form
-├── public/
-│   ├── favicon.svg         # Custom DC starlight monogram favicon
-│   ├── picture-1.jpg       # Cosmic background asset
-│   └── picture-2.jpeg      # Profile photograph asset
-├── src/
-│   ├── assets/
-│   │   ├── picture-1.jpg
-│   │   └── picture-2.jpeg
-│   ├── components/
-│   │   ├── Navbar.jsx      # Responsive desktop & mobile slide-out drawer
-│   │   ├── Loader.jsx      # Terminal system boot loading sequence
-│   │   ├── Hero.jsx        # Hero banner with Picture 1 & Picture 2
-│   │   ├── About.jsx       # Narrative & interactive trajectory pipeline
-│   │   ├── Skills.jsx      # Multi-column grid with authentic tech logos
-│   │   ├── Projects.jsx    # Project cards with architecture inspector
-│   │   ├── Experience.jsx  # Academic timeline & 'Currently Exploring'
-│   │   ├── Contact.jsx     # Full-stack validated contact form
-│   │   ├── Footer.jsx      # Identity, social links & copyright
-│   │   └── TechIcon.jsx    # Authentic vector icons for all tech stacks
-│   ├── data/
-│   │   ├── projects.js     # Projects data & architecture specifications
-│   │   ├── skills.js       # Categorized engineering competencies
-│   │   └── experience.js   # Experience and roadmap data
-│   ├── App.jsx             # Root portfolio assembler
-│   ├── index.css           # Tailwind CSS v4, custom scrollbars & fonts
-│   └── main.jsx            # React root mount
-├── .env.example            # Environment configuration template
-├── .gitignore              # Git ignore rules for node_modules and secrets
-├── index.html              # SEO, Open Graph & Twitter metadata
-├── package.json            # Scripts and dependencies
-├── server.js               # Standalone Express backend for Node/Docker
-├── vercel.json             # Vercel routing configuration
-└── vite.config.js          # Vite config with dev contact middleware
-```
+</div>
 
 ---
 
-## Getting Started & Deployment Guide
+### 🚀 About Me
 
-Follow these steps to run the portfolio locally and deploy to production on Vercel:
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/imdebanjan/portfolio.git
-cd portfolio
+```yaml
+name: Debanjan Chakraborty
+role: Software Developer / Backend & Full Stack Engineer
+location: Alipurduar,West Bengal,India
+passions:
+  - Building high-performance microservices & APIs
+  - Distributed systems, cloud infrastructure & modern dev tools
+  - Writing scalable, clean, and maintainable code
+currently_learning: Advanced Cloud Architecture & Distributed Systems
+ask_me_about: Golang, Spring Boot, Java, Python, DSA, System Design
+fun_fact: "I turn caffeine and curiosity into working software ☕💻"
 ```
 
-### 2. Install dependencies
-```bash
-npm install
-```
-
-### 3. Configure environment variables
-Copy `.env.example` to `.env` and fill in your credentials:
-```bash
-cp .env.example .env
-```
-Contents of `.env`:
-```env
-SMTP_HOST=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USER=your_email@gmail.com
-SMTP_PASSWORD=your_app_specific_password
-CONTACT_EMAIL=debanjanchakraborty108@gmail.com
-PORT=5000
-```
-> *Note: In development, if SMTP credentials are not yet supplied, the endpoint will simulate receipt and log output without failing.*
-
-### 4. Run the development server
-```bash
-npm run dev
-```
-Open `http://localhost:5173` in your browser.
-
-### 5. Validate the production build
-```bash
-npm run build
-```
-Verify that the `dist/` directory generates with 0 errors.
-
-### 6. Push to GitHub
-```bash
-git add .
-git commit -m "feat: complete professional full-stack portfolio"
-git branch -M main
-git remote add origin https://github.com/imdebanjan/portfolio.git
-git push -u origin main
-```
-
-### 7. Import repository into Vercel
-1. Log in to [Vercel](https://vercel.com).
-2. Click **"Add New..."** → **"Project"**.
-3. Import the `portfolio` repository from your GitHub account.
-
-### 8. Add environment variables
-In the Vercel project settings under **Environment Variables**, add:
-- `SMTP_HOST`
-- `SMTP_PORT`
-- `SMTP_USER`
-- `SMTP_PASSWORD`
-- `CONTACT_EMAIL` (set to `debanjanchakraborty108@gmail.com`)
-
-### 9. Deploy
-Click **Deploy**. Vercel will build the frontend assets using Vite and automatically mount `api/contact.js` as an edge serverless function.
+- 🔭 **Currently working on:** Robust backend services and open-source projects
+- 🌱 **Learning & growing:** High-throughput microservices in Go & Spring Boot
+- 💡 **Looking to collaborate on:** Open-source backend tooling & innovative projects via [GitHub](https://github.com/imdebanjan)
+- 💬 **Ask me about:** Golang, Spring Boot, Microservices, System Design
+- 📫 **Reach me at:**
+  - 🌐 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/debanjan11)
+  - 🐙 **GitHub:** [@imdebanjan](https://github.com/imdebanjan)
+  - 🐦 **X (Twitter):** [@debanjantwt](https://x.com/debanjantwt)
+  - ✉️ **Email:** [debanjanchakraborty108@gmail.com](mailto:debanjanchakraborty108@gmail.com)
 
 ---
 
-## Security & Performance Considerations
+### 🛠️ Tech Stack & Skills
 
-- **No Hardcoded Secrets**: All SMTP credentials and endpoints use environment variables.
-- **Reply-To Headers**: Form inquiries automatically set the sender's email as `Reply-To`, allowing one-click responses directly from your email client.
-- **Anti-Spam Protection**: Silent honeypot input trap prevents automated spam bots.
-- **Client & Server Validation**: Input fields are strictly sanitized and validated on both client and server layers.
-- **Accessibility & SEO**: WCAG-compliant color contrast, semantic HTML, ARIA landmarks, keyboard focus styling, and comprehensive OpenGraph / Twitter metadata.
+<div align="center">
+
+#### Languages
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+#### Frameworks & Libraries
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+#### Cloud, Databases & Tools
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+</div>
+
+---
+
+### 🤝 GitHub Collaboration
+
+I actively collaborate on open-source projects, high-performance backend tools, and distributed architectures. Let's build something impactful together!
+
+| Collaboration Area | Focus & Project Scope | Preferred Stack | GitHub Link / Action |
+| :--- | :--- | :--- | :--- |
+| **Backend Microservices** | High-throughput distributed services & REST/gRPC APIs | Go, Spring Boot, PostgreSQL | [Browse GitHub Repos](https://github.com/imdebanjan?tab=repositories) |
+| **Open Source Tooling** | Developer CLI utilities, automation scripts & workflow engines | Go, Python, TypeScript | [Collaborate on GitHub](https://github.com/imdebanjan) |
+| **Cloud & Distributed Systems** | Containerized architectures, message queues & cache optimizations | AWS, Docker, Redis, Go, SQL | [Start an Issue / PR](https://github.com/imdebanjan) |
+| **Code Reviews & Discussions** | System design patterns, algorithm optimization & clean code | Java, Go, System Design | [Connect via X](https://x.com/debanjantwt) or [LinkedIn](https://www.linkedin.com/in/debanjan11) |
+
+---
+
+### 📊 GitHub Activity & Commits Table
+
+<div align="center">
+
+<!-- GitHub Stats & Commit Streak Table Layout -->
+<table>
+  <tr>
+    <th width="50%" align="center">⚡ GitHub Analytics Overview</th>
+    <th width="50%" align="center">🔥 Commit Streak & Consistency</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=imdebanjan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="100%" />
+    </td>
+    <td align="center">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=imdebanjan&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">📈 Commit Activity & Timeline Graph</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=imdebanjan&theme=tokyo-night&hide_border=true&area=true" alt="Commit Activity Graph" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">🟩 GitHub Commits Contribution Matrix</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://ghchart.rshah.org/38BDF8/imdebanjan" alt="Debanjan's GitHub Commits Chart" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imdebanjan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="65%" />
+
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=imdebanjan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+</div>
+
+---
+
+### 📬 Contacts & Social Links
+
+Looking to connect, discuss a project, collaborate on open-source code, or just chat about tech? Feel free to reach out!
+
+| Platform | Handle / Profile | Best For | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **X (Twitter)** | `@debanjantwt` | Quick DMs, tech discussions, and updates | [Chat on X](https://x.com/debanjantwt) |
+| **LinkedIn** | `debanjan11` | Professional networking, opportunities, and endorsements | [Connect on LinkedIn](https://www.linkedin.com/in/debanjan11) |
+| **GitHub** | `@imdebanjan` | Repositories, open-source collaboration, issues & PRs | [Follow on GitHub](https://github.com/imdebanjan) |
+| **Email** | `debanjanchakraborty108@gmail.com` | Official communication and detailed inquiries | [Send Email](mailto:debanjanchakraborty108@gmail.com) |
+
+<br/>
+
+<div align="center">
+
+[![X / Twitter](https://img.shields.io/badge/X-@debanjantwt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/debanjantwt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debanjan11)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imdebanjan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![Gmail](https://img.shields.io/badge/Gmail-debanjanchakraborty108@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:debanjanchakraborty108@gmail.com)
+
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>⭐ Designed with passion. Feel free to star or fork this repository!</sub>
+</div>
